@@ -1,0 +1,15 @@
+# ================================
+# ViPlant — Python Dependencies
+# ================================
+
+# Google Gemini Embedding API (SDK mới, thay thế google-generativeai đã deprecated)
+google-genai>=1.0.0
+
+# Milvus Vector Database client
+pymilvus>=2.4.0
+
+# Markdown text splitter (từ LangChain, không cần cài toàn bộ langchain)
+langchain-text-splitters>=0.2.0
+
+# Đọc file .env
+python-dotenv>=1.0.0
